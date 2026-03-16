@@ -1,0 +1,2 @@
+cd /Users/yashpachhade/GazeSync
+echo "python-3.11" > runtime.txt
